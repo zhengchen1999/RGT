@@ -1,0 +1,199 @@
+{
+  "project": "RGT",
+  "baseline": "2026-12-28",
+  "pages": [
+    {
+      "url": "https://github.com/OpenModelDB/model-hub/releases/tag/rgt",
+      "model": "RGT",
+      "kind": "Original weights",
+      "weights": {
+        "153041053": "2x-RGT.pth",
+        "153042465": "3x-RGT.pth",
+        "153043772": "4x-RGT.pth",
+        "153044199": "4x-RGT_S.pth",
+        "153041475": "2x-RGT.safetensors",
+        "153041849": "2x-RGT_S.pth",
+        "153044025": "4x-RGT.safetensors",
+        "153042074": "2x-RGT_S.safetensors",
+        "153042866": "3x-RGT.safetensors",
+        "153043276": "3x-RGT_S.pth",
+        "153043544": "3x-RGT_S.safetensors",
+        "153044393": "4x-RGT_S.safetensors"
+      },
+      "initial": {
+        "153041053": 2015,
+        "153042465": 1972,
+        "153043772": 1972,
+        "153044199": 1916,
+        "153041475": 30,
+        "153041849": 22,
+        "153044025": 21,
+        "153042074": 18,
+        "153042866": 15,
+        "153043276": 14,
+        "153043544": 10,
+        "153044393": 10
+      }
+    },
+    {
+      "url": "https://github.com/Phhofm/models/releases/tag/4xNomosUni_rgt_multijpg",
+      "model": "4xNomosUni_rgt_multijpg",
+      "kind": "Derived model",
+      "weights": {
+        "157503282": "4xNomosUni_rgt_multijpg.pth",
+        "157500644": "4xNomosUni_rgt_multijpg.safetensors",
+        "157504400": "4xNomosUni_rgt_multijpg_fp32.onnx"
+      },
+      "initial": {
+        "157503282": 365,
+        "157500644": 165,
+        "157504400": 97
+      }
+    },
+    {
+      "url": "https://github.com/Phhofm/models/releases/tag/4xNomosUni_rgt_s_multijpg",
+      "model": "4xNomosUni_rgt_s_multijpg",
+      "kind": "Same architecture",
+      "weights": {
+        "157674842": "4xNomosUni_rgt_s_multijpg.pth",
+        "157674761": "4xNomosUni_rgt_s_multijpg.safetensors",
+        "157675043": "4xNomosUni_rgt_s_multijpg_fp32.onnx"
+      },
+      "initial": {
+        "157674842": 300,
+        "157674761": 103,
+        "157675043": 84
+      }
+    },
+    {
+      "url": "https://github.com/Phhofm/models/releases/tag/4xRealWebPhoto_RGT",
+      "model": "4xRealWebPhoto_RGT",
+      "kind": "Derived model",
+      "weights": {
+        "157487378": "4xRealWebPhoto_RGT.pth",
+        "157487474": "4xRealWebPhoto_v0_rgt_s.pth",
+        "157487358": "4xRealWebPhoto_RGT.safetensors",
+        "157487400": "4xRealWebPhoto_RGT_fp32.onnx",
+        "157487448": "4xRealWebPhoto_v0_rgt_s.safetensors",
+        "157487513": "4xRealWebPhoto_v0_rgt_s_fp32.onnx"
+      },
+      "initial": {
+        "157487378": 339,
+        "157487474": 257,
+        "157487358": 106,
+        "157487400": 82,
+        "157487448": 77,
+        "157487513": 77
+      }
+    },
+    {
+      "url": "https://github.com/Phhofm/models/releases/tag/4xRealWebPhoto_v2_rgt_s",
+      "model": "4xRealWebPhoto_v2_rgt_s",
+      "kind": "Derived model",
+      "weights": {
+        "157296573": "4xRealWebPhoto_v2_rtg_s.pth",
+        "157299539": "4xRealWebPhoto_v2_rtg_s.safetensors",
+        "157298588": "4xRealWebPhoto_v2_rgt_s_fp32.onnx"
+      },
+      "initial": {
+        "157296573": 3213,
+        "157299539": 1381,
+        "157298588": 943
+      }
+    },
+    {
+      "url": "https://github.com/Phhofm/models/releases/tag/4xTextures_GTAV_rgt-s",
+      "model": "4xTextures_GTAV_rgt-s",
+      "kind": "Derived model",
+      "weights": {
+        "165969185": "4xTextures_GTAV_rgt-s.pth",
+        "165969188": "4xTextures_GTAV_rgt-s.safetensors",
+        "165969190": "4xTextures_GTAV_rgt-s_fp32_opset17.onnx"
+      },
+      "initial": {
+        "165969185": 2888,
+        "165969188": 1354,
+        "165969190": 794
+      }
+    },
+    {
+      "url": "https://github.com/Phhofm/models/releases/tag/4xTextures_GTAV_rgt-s_dither",
+      "model": "4xTextures_GTAV_rgt-s_dither",
+      "kind": "Derived model",
+      "weights": {
+        "166733616": "4xTextures_GTAV_rgt-s_dither.pth",
+        "166733624": "4xTextures_GTAV_rgt-s_dither.safetensors",
+        "166733635": "4xTextures_GTAV_rgt-s_dither_fp32_opset17.onnx"
+      },
+      "initial": {
+        "166733616": 1908,
+        "166733624": 815,
+        "166733635": 576
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/deepghs/rgt_upscaler_onnx",
+      "model": "rgt_upscaler_onnx",
+      "kind": "Same architecture",
+      "initial": {
+        "downloads": 1279
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/nesaorg/4xNomosUni_rgt_multijpg_fp32",
+      "model": "4xNomosUni_rgt_multijpg_fp32",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 276
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/nesaorg/4xNomosUni_rgt_s_multijpg_fp32",
+      "model": "4xNomosUni_rgt_s_multijpg_fp32",
+      "kind": "Same architecture",
+      "initial": {
+        "downloads": 281
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/nesaorg/4xRealWebPhoto_RGT_fp32",
+      "model": "4xRealWebPhoto_RGT_fp32",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 283
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/nesaorg/4xRealWebPhoto_v0_rgt_s_fp32",
+      "model": "4xRealWebPhoto_v0_rgt_s_fp32",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 282
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/nesaorg/4xRealWebPhoto_v2_rgt_s_fp32",
+      "model": "4xRealWebPhoto_v2_rgt_s_fp32",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 280
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/nesaorg/4xTextures_GTAV_rgt-s_dither_fp32_opset17",
+      "model": "4xTextures_GTAV_rgt-s_dither_fp32_opset17",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 282
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/nesaorg/4xTextures_GTAV_rgt-s_fp32_opset17",
+      "model": "4xTextures_GTAV_rgt-s_fp32_opset17",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 283
+      }
+    }
+  ]
+}
