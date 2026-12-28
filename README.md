@@ -5,7 +5,7 @@
 [[paper](https://openreview.net/pdf?id=owziuM1nsR)] [[arXiv](https://arxiv.org/abs/2303.06373)] [[supplementary material](https://openreview.net/attachment?id=owziuM1nsR&name=supplementary_material)] [[visual results](https://drive.google.com/drive/folders/1TWIl66LPtojEbnlUr-s7qkUuTd7RF7Hp?usp=sharing)] [[pretrained models](https://drive.google.com/drive/folders/1UNn5LvnfQAi6eHAHz-mTYWu8vCJs5kwu?usp=sharing)]
 
 
-![Model family downloads · 27,180](https://img.shields.io/badge/Model%20family%20downloads-27%2C180-087F76)
+[![Model family downloads · 27,180](https://img.shields.io/badge/Model%20family%20downloads-27%2C180-087F76)](https://github.com/zhengchen1999/RGT#models "Download pretrained models")
 
 #### 🔥🔥🔥 News
 
