@@ -4,8 +4,15 @@
 
 [[paper](https://openreview.net/pdf?id=owziuM1nsR)] [[arXiv](https://arxiv.org/abs/2303.06373)] [[supplementary material](https://openreview.net/attachment?id=owziuM1nsR&name=supplementary_material)] [[visual results](https://drive.google.com/drive/folders/1TWIl66LPtojEbnlUr-s7qkUuTd7RF7Hp?usp=sharing)] [[pretrained models](https://drive.google.com/drive/folders/1UNn5LvnfQAi6eHAHz-mTYWu8vCJs5kwu?usp=sharing)]
 
+
+![Model family downloads · 27,180](https://img.shields.io/badge/Model%20family%20downloads-27%2C180-087F76)
+
 #### 🔥🔥🔥 News
 
+- **2026-02-27:** [Image Toolbox](https://github.com/T8RIN/ImageToolbox/releases/tag/3.7.0) now supports 4× image upscaling on Android with [RealWebPhoto v2](https://github.com/T8RIN/ImageToolbox/blob/3.7.0/feature/ai-tools/src/main/java/com/t8rin/imagetoolbox/feature/ai_tools/domain/model/NeuralModel.kt#L951-L959), a model based on RGT-S. 🎉🎉🎉
+- **2024-06-01:** [ComfyUI-Manager](https://github.com/Comfy-Org/ComfyUI-Manager/commit/8e10e332001f0442bb1056bdb36994e38b261049) now offers pre-trained RGT and RGT-S models (×2, ×3 and ×4) for download. 📦📦📦
+- **2024-05-26:** [ComfyUI](https://github.com/Comfy-Org/ComfyUI/pull/2146) adds RGT support via [Spandrel](https://github.com/chaiNNer-org/spandrel/blob/v0.3.1/libs/spandrel/spandrel/__helpers/main_registry.py#L58-L59). 🎉🎉🎉
+- **2024-04-11:** [chaiNNer](https://github.com/chaiNNer-org/chaiNNer/releases/tag/v0.23.0) adds RGT support in v0.23.0. 🚀🚀🚀
 - **2024-02-04:** Code and pre-trained models are released. 🎊🎊🎊
 - **2023-09-29:** This repo is released.
 
