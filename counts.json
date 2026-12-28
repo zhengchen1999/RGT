@@ -1,0 +1,121 @@
+{
+  "project": "RGT",
+  "pages": {
+    "https://github.com/OpenModelDB/model-hub/releases/tag/rgt": {
+      "date": "2026-12-28",
+      "counts": {
+        "153041053": 2015,
+        "153042465": 1972,
+        "153043772": 1972,
+        "153044199": 1916,
+        "153041475": 30,
+        "153041849": 22,
+        "153044025": 21,
+        "153042074": 18,
+        "153042866": 15,
+        "153043276": 14,
+        "153043544": 10,
+        "153044393": 10
+      }
+    },
+    "https://github.com/Phhofm/models/releases/tag/4xNomosUni_rgt_multijpg": {
+      "date": "2026-12-28",
+      "counts": {
+        "157503282": 365,
+        "157500644": 165,
+        "157504400": 97
+      }
+    },
+    "https://github.com/Phhofm/models/releases/tag/4xNomosUni_rgt_s_multijpg": {
+      "date": "2026-12-28",
+      "counts": {
+        "157674842": 300,
+        "157674761": 103,
+        "157675043": 84
+      }
+    },
+    "https://github.com/Phhofm/models/releases/tag/4xRealWebPhoto_RGT": {
+      "date": "2026-12-28",
+      "counts": {
+        "157487378": 339,
+        "157487474": 257,
+        "157487358": 106,
+        "157487400": 82,
+        "157487448": 77,
+        "157487513": 77
+      }
+    },
+    "https://github.com/Phhofm/models/releases/tag/4xRealWebPhoto_v2_rgt_s": {
+      "date": "2026-12-28",
+      "counts": {
+        "157296573": 3213,
+        "157299539": 1381,
+        "157298588": 943
+      }
+    },
+    "https://github.com/Phhofm/models/releases/tag/4xTextures_GTAV_rgt-s": {
+      "date": "2026-12-28",
+      "counts": {
+        "165969185": 2888,
+        "165969188": 1354,
+        "165969190": 794
+      }
+    },
+    "https://github.com/Phhofm/models/releases/tag/4xTextures_GTAV_rgt-s_dither": {
+      "date": "2026-12-28",
+      "counts": {
+        "166733616": 1908,
+        "166733624": 815,
+        "166733635": 576
+      }
+    },
+    "https://modelscope.cn/models/deepghs/rgt_upscaler_onnx": {
+      "date": "2026-12-28",
+      "counts": {
+        "downloads": 1279
+      }
+    },
+    "https://modelscope.cn/models/nesaorg/4xNomosUni_rgt_multijpg_fp32": {
+      "date": "2026-12-28",
+      "counts": {
+        "downloads": 276
+      }
+    },
+    "https://modelscope.cn/models/nesaorg/4xNomosUni_rgt_s_multijpg_fp32": {
+      "date": "2026-12-28",
+      "counts": {
+        "downloads": 281
+      }
+    },
+    "https://modelscope.cn/models/nesaorg/4xRealWebPhoto_RGT_fp32": {
+      "date": "2026-12-28",
+      "counts": {
+        "downloads": 283
+      }
+    },
+    "https://modelscope.cn/models/nesaorg/4xRealWebPhoto_v0_rgt_s_fp32": {
+      "date": "2026-12-28",
+      "counts": {
+        "downloads": 282
+      }
+    },
+    "https://modelscope.cn/models/nesaorg/4xRealWebPhoto_v2_rgt_s_fp32": {
+      "date": "2026-12-28",
+      "counts": {
+        "downloads": 280
+      }
+    },
+    "https://modelscope.cn/models/nesaorg/4xTextures_GTAV_rgt-s_dither_fp32_opset17": {
+      "date": "2026-12-28",
+      "counts": {
+        "downloads": 282
+      }
+    },
+    "https://modelscope.cn/models/nesaorg/4xTextures_GTAV_rgt-s_fp32_opset17": {
+      "date": "2026-12-28",
+      "counts": {
+        "downloads": 283
+      }
+    }
+  }
+}
